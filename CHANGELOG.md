@@ -8,6 +8,10 @@
 ### 新增
 - 浏览器优先、Node 18 自动回退的 WebCrypto 适配层
 - 首个 1.0.0 版本发布
+- `v*` 标签推送触发三版本 CI
+
+### 变更
+- GitHub Actions 升级至 checkout v7 与 setup-node v7
 
 ### 修复
 - 修复 Node 18 下 SHA 哈希与 UUID 生成因全局 `crypto` 缺失而失败
