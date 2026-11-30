@@ -69,9 +69,10 @@ devbox/
 │   ├── codec.js          #   URL / Base64(UTF-8 安全)
 │   ├── colorconv.js      #   HEX ⇄ RGB ⇄ HSL
 │   ├── identity.js       #   UUID v4 生成与校验
-│   └── hash.js           #   WebCrypto SHA 系列
+│   ├── hash.js           #   WebCrypto SHA 系列
+│   └── webcrypto.js      #   浏览器 / Node 18+ WebCrypto 适配
 ├── tests/*.test.js       # 35 个 node:test 用例
-└── .github/workflows/ci.yml  # CI:三系统 × Node 20/24
+└── .github/workflows/ci.yml  # CI:Ubuntu × Node 18/20/22
 ```
 
 ## ❓ 常见问题
